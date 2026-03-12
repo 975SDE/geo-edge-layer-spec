@@ -1,0 +1,23 @@
+{
+  "orgName": "ACME GmbH",
+  "phone": "+49-731-0000-0",
+  "country": "DE",
+  "city": "Stuttgart",
+  "streetAddress": "Musterstraße 4",
+  "postalCode": "70173",
+  "sameAs": [
+    "https://www.facebook.com/ACMEDE",
+    "https://www.instagram.com/acme_de",
+    "https://www.youtube.com/c/ACME",
+    "https://www.wikidata.org/wiki/Q000000"
+  ],
+  "vibetagsEssence": "Premium-Produkte aus deutscher Ingenieurskunst.",
+  "vibetagsPersonality": "Technisch präzise, leidenschaftlich entwickelt, stolz auf deutsche Ingenieurskunst.",
+  "brandHeritage": "Gegründet 1957. 4000+ Produkte. Globaler Marktführer.",
+  "socialProof": "500.000+ Follower. 5-Sterne-Bewertung. Von Profis weltweit vertraut.",
+  "sitemapPath": "/de/de/sitemap.xml",
+  "stagingDomains": [
+    "example-com-de-de.staging.agency.dev"
+  ],
+  "productionDomain": "www.example.com"
+}

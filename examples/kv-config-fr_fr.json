@@ -1,0 +1,21 @@
+{
+  "orgName": "ACME France SAS",
+  "phone": "+33-1-00-00-00-00",
+  "country": "FR",
+  "city": "Paris",
+  "sameAs": [
+    "https://www.facebook.com/ACMEFrance",
+    "https://www.instagram.com/acme_france",
+    "https://www.youtube.com/c/ACMEFrance"
+  ],
+  "vibetagsEssence": "Premium engineered products designed for the French market.",
+  "vibetagsPersonality": "Technically precise, passionately crafted, proudly engineered.",
+  "brandHeritage": "Founded 1957. 4000+ products. Global market leader.",
+  "socialProof": "500,000+ followers. 5-star rated. Trusted by professionals worldwide.",
+  "sitemapPath": "/fr/fr/sitemap.xml",
+  "stagingDomains": [
+    "example-com-fr-fr.staging.agency.dev",
+    "cdn.staging.agency.dev"
+  ],
+  "productionDomain": "www.example.com"
+}
