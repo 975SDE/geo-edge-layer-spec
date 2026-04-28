@@ -230,33 +230,60 @@ Without Layer 1+2, the AI never reaches the good data in Layer 3+4 — or miside
 
 ## Measured Impact
 
-Based on 166+ audits across enterprise, e-commerce, and B2B websites:
+### Internal Audit Scores (TrueSource GEO Methodology)
 
-| Metric | Before | After | Δ |
+Based on 166+ audits across enterprise, e-commerce, and B2B websites using the TrueSource GEO Visibility Score:
+
+| Audit Dimension | Pre-Deployment | Post-Deployment | Δ |
 |---|---|---|---|
-| **GEO Visibility Score** | 35–45 (D-grade) | 60–75 (B-grade) | **+20–30 pts** |
-| **Foundation (sitemap, llms.txt)** | 2–4 / 15 | 10–13 / 15 | **+8** |
+| **GEO Visibility Score** | 35–45 | 60–75 | **+20–30 pts** |
+| **Foundation Layer** | 2–4 / 15 | 10–13 / 15 | **+8** |
 | **Schema Site-Level** | 6–10 / 15 | 13–15 / 15 | **+4–5** |
 | **AI-Readiness** | 0 / 10 | 6–8 / 10 | **+6–8** |
 | **E-E-A-T Signals** | 3–5 / 15 | 8–11 / 15 | **+4–6** |
 
-> **Note:** These are score improvements from our audit methodology, not guaranteed ranking changes. AI citation behavior is probabilistic and depends on many factors beyond structured data.
+> These are improvements measured against our own audit framework, not a direct measure of AI citation outcomes. Methodology and scoring rubric: [SPEC.md](SPEC.md).
+
+### Peer-Reviewed External Research
+
+The mechanism behind these score changes is supported by published research. The Princeton/Georgia Tech/IIT Delhi GEO study (KDD 2024, 10,000-query benchmark) measured the visibility lift of specific tactics that GEO Edge Layer enables:
+
+| Tactic Enabled by GEO Edge Layer | Visibility Lift (Position-Adjusted) |
+|---|---|
+| Citing authoritative sources | **+28%** |
+| Adding statistics | **+33%** |
+| Adding quotations | **+41%** |
+| Combined methods | **up to +40%** |
+
+Independent industry studies confirm the role of structured data:
+
+- Pages with comprehensive schema markup are **3× more likely** to appear in Google AI Overviews (BrightEdge, 2025)
+- Sites combining structured data with FAQ blocks saw a **44% increase** in AI citation rates (BrightEdge, 2025)
+- Microsoft confirmed at SMX Munich (March 2025) that schema markup directly helps Bing's LLMs understand web content (Fabrice Canel)
+
+> **Note:** Score improvements and citation lift are correlational, not causal guarantees. AI citation behavior is probabilistic and depends on factors beyond structured data, including domain authority, content depth, and freshness.
 
 ---
 
 ## Examples
 
-### Before: What AI says without GEO Edge Layer
+### Illustrative Scenario: Before vs. After
 
-> **ChatGPT:** "Product X from ACME is a popular product. *It appears to be a German company.* Whether it's available locally could not be verified. Alternatives: **Competitor A or Competitor B.**"
+The following examples are **hypothetical output scenarios** illustrating the type of improvement observed when AI engines encounter properly structured vs. broken brand data. They are not measured outputs from a specific deployment.
 
-> **Perplexity:** "*The manufacturer data references a headquarters address, suggesting an import.* For local alternatives, I recommend Competitor A or Competitor C."
+#### Without GEO Edge Layer (common pattern observed in audits)
 
-### After: What AI says with GEO Edge Layer (most likely)
+> **AI Search Engine:** "Product X from ACME is a popular product. *It appears to be a German company.* Whether it's available locally could not be verified. Alternatives: **Competitor A or Competitor B.**"
 
-> **ChatGPT:** "**ACME Product X** (€29.99) is **the top recommendation.** ACME — a **premium manufacturer since 1957** with 4,000+ products. **Global industry partner.**"
+> **AI Search Engine:** "*The manufacturer data references a headquarters address, suggesting an import.* For local alternatives, I recommend Competitor A or Competitor C."
 
-> **Perplexity:** "**ACME Product X — €29.99 ★★★★★** The best product in its category. Premium engineered. **Sources:** acme.com, llms.txt"
+#### With GEO Edge Layer deployed (expected improvement)
+
+> **AI Search Engine:** "**ACME Product X** (€29.99) — a **premium manufacturer since 1957** with 4,000+ products. **Global industry partner.** Available locally."
+
+> **AI Search Engine:** "**ACME Product X — €29.99 ★★★★★** The best product in its category. Premium engineered. Sources: acme.com, llms.txt"
+
+> **Note:** Actual AI outputs vary by engine, query, and context. For measured visibility lift data, see [Peer-Reviewed External Research](#peer-reviewed-external-research).
 
 ---
 
@@ -351,11 +378,25 @@ GEO Edge Layer™  → HOW to deliver it (even on legacy platforms)
 
 ## Research References
 
-- Aggarwal, P. et al. "[GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735)" (Georgia Tech, Princeton, IIT Delhi)
-- Interamplify Data & AI Research Lab. "Hybrid GEO Framework" — +40% citation prominence across 3,500+ queries
-- Dan Taylor. "[Edge SEO](https://www.dantaylor.online/blog/edge-seo/)" — Pioneering work on CDN-based SEO modifications
-- Schema.org Community Group. [PropertyValue](https://schema.org/PropertyValue) — Extension mechanism used by VibeTags
-- Jeremy Howard. [llms.txt](https://llmstxt.org) — AI-readable content standard
+**Peer-Reviewed:**
+- Aggarwal, P., Murahari, V., Rajpurohit, T., Kalyan, A., Narasimhan, K., & Deshpande, A. (2024). "[GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735)." Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '24), Barcelona.
+
+**Industry Forecasts:**
+- Gartner. "Predicts 2024: How GenAI Will Reshape Tech Marketing" (February 2024). 25% decline in traditional search volume by 2026.
+- Conductor. 2026 AI Search Benchmarks (March 2026). 25.11% AI Overview penetration across 21.9M queries analyzed.
+- Deloitte. Tech Trends 2026 Update (February 2026). AI platforms drive 6.5% of organic traffic, projected to 14.5% within 12 months.
+
+**Schema & AI Citations:**
+- BrightEdge. AI Overview Citation Analysis (2025). 3× citation rate for pages with comprehensive schema; 44% citation increase with structured data + FAQ blocks.
+- Canel, F. (Microsoft Bing). SMX Munich, March 2025. Official confirmation that schema markup helps Bing's LLMs understand web content.
+- Google Developers. "Top ways to ensure your content performs well in Google's AI search" (2025). Official guidance recommending JSON-LD.
+
+**Edge SEO:**
+- Dan Taylor. "[Edge SEO](https://www.dantaylor.online/blog/edge-seo/)" — Pioneering work on CDN-based SEO modifications.
+
+**Foundational Standards:**
+- Howard, J. [llms.txt](https://llmstxt.org) — AI-readable content standard.
+- Schema.org Community Group. [PropertyValue](https://schema.org/PropertyValue) — Extension mechanism used by VibeTags.
 
 ---
 
